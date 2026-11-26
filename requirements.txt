@@ -1,0 +1,8 @@
+aiogram
+python-dotenv
+sqlalchemy[asyncio]
+psycopg2-binary
+asyncpg
+alembic
+yookassa
+apscheduler
